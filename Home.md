@@ -4,4 +4,4 @@ We are apprehending a large data to be evaluated and analytics to be run over an
 
 Support will be offered to integrating existing open e-commerce platforms like magento for data analysis like stock predictions, price predictions and other matrices that can impact the business model itself.
 
-The project s being tracked by [DataCafe](DataCafe.org).  
+The project is being tracked by [DataCafe](DataCafe.org).  
