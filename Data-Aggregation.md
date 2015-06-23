@@ -4,10 +4,15 @@ Scraped data will be eventually stored in the JSON format into the MongoDB and J
 
 Main elements we are interested in are as below -
 Title,
+
 Seller and seller wise price,
+
 Overall rating,
+
 Review Comments and user making comments,
+
 Complete breadcrumb for categorization and recommendation,
+
 Key Features (again for categorization and recommendation)
 
 Eventually JSON object has to be created for above details and persisted in MongoDB.
