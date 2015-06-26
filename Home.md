@@ -4,4 +4,19 @@ We are apprehending a large data to be evaluated and analytics to be run over an
 
 Support will be offered to integrating existing open e-commerce platforms like magento for data analysis like stock predictions, price predictions and other matrices that can impact the business model itself.
 
+Some of the matrices we are going to support are -
+
+* Cost of Acquiring Customer (CAC)
+* Conversion Rate (CR)
+* Shopping Cart Abandonment
+* Average Order Value (AOV)
+* Churn
+* Customer Lifetime Value (LTV)
+* Hourly, daily, weekly, monthly, quarterly, and annual sales
+* Average margin
+* New customer orders versus returning customer sales
+* Product relationship
+* Inventory levels
+* Competitive pricing
+
 The project is being tracked by [DataCafe](DataCafe.org).  
